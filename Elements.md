@@ -16,6 +16,8 @@ depending on the type of element, there might be extra functionality exposed.
  * get() -> returns a promise with the inner text of the element
  * click() -> clicks the element
 
+## Forms
+
 ### submit, button
 
   * click() -> clicks the element
