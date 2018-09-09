@@ -16,6 +16,11 @@ depending on the type of element, there might be extra functionality exposed.
  * get() -> returns a promise with the inner text of the element
  * click() -> clicks the element
 
+### image
+
+ * get() -> returns the src attribute of the image
+ * click() -> clicks the image
+
 ## Forms
 
 ### submit, button
