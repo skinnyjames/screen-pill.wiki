@@ -3,7 +3,7 @@
 All elements have the following methods
 
 * `waitUntil(callback(element), {timeout: milliseconds, message: 'custom message'})`
-* `waitUntilPresent({timeout, milliseconds, message: 'custom message'})`
+* `waitUntilPresent({timeout: milliseconds, message: 'custom message'})`
 * `allElements() // returns promise of selenium elements`
 * `element() //returns promise with selenium element`
 
