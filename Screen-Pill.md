@@ -53,5 +53,7 @@ const driver = new webdriver.Builder().forBrowser('chrome').build()
 
 var page = new FooPage(driver)
 page.login('skinnyjames', 'ssshhhhhh')
-expect(page.text()).to.eventually.match(/Welcome/)
+.then(_ => {
+  expect(page.text()).to.eventually.match(/Welcome/)
+})
 ```
